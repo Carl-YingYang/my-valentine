@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import './LoveLetter.css';
+import profilePhoto from '../../assets/julyena.jpg';
 
 const LoveLetter = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -27,8 +28,28 @@ const LoveLetter = () => {
           <div className="letter-paper">
             <div className="letter-lines"></div>
             <div className="letter-paper-content">
-              <div className="letter-header">💕</div>
+              {/* Profile Picture */}
+              <div className="profile-picture-container">
+                <div className="profile-picture-border">
+                  <img 
+                    src={profilePhoto} 
+                    alt="Julianne Alexa Fernandez" 
+                    className="profile-picture"
+                  />
+                </div>
+              </div>
+              
+              {/* Name */}
+              <h3 className="recipient-name">Julianne Alexa Fernandez</h3>
+              
+              {/* Divider */}
+              <div className="letter-divider">
+                <span className="divider-heart">♥</span>
+              </div>
+              
+              {/* Message */}
               <p className="letter-message">happy valentines<br/>sayo boii!</p>
+              
               <div className="letter-decoration">✨</div>
             </div>
           </div>
